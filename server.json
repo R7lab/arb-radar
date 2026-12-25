@@ -1,0 +1,57 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.R7lab/arb-radar",
+  "title": "Arb-Radar: Prediction Markets Arbitrage & Kalshi L2 Depth",
+  "description": "Kalshi v2, Polymarket Gamma & Manifold odds, cross-venue arbitrage spreads & Kalshi L2 orderbooks.",
+  "version": "1.0.0",
+  "websiteUrl": "https://r7ai.xyz/arb",
+  "repository": {
+    "url": "https://github.com/R7lab/arb-radar",
+    "source": "github",
+    "id": "1511793130"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/R7lab/r7lab-mcp-actors/main/assets/r7lab-logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/r7lab/arb-radar:1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://r7ai.xyz/arb/api/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "freeTier": "Free zero-key remote MCP via https://r7ai.xyz/arb/api/mcp (30 calls/hr) or unlimited local Docker stdio",
+      "categories": [
+        "prediction-markets",
+        "kalshi",
+        "polymarket",
+        "manifold",
+        "arbitrage",
+        "quant",
+        "trading",
+        "finance"
+      ],
+      "tools": [
+        "scan_prediction_markets: Query and rank normalized active binary prediction markets across Kalshi v2, Polymarket Gamma, and Manifold Markets by keyword, venue subset, 24h volume, and sort order",
+        "find_cross_venue_arbitrage: Discover semantically matched cross-venue prediction market pairs where YES probability diverges across Kalshi, Polymarket, and Manifold with explicit buy/sell YES venue prices",
+        "get_kalshi_orderbook_depth: Fetch live Kalshi v2 L2 binary orderbook depth, top YES/NO bid-ask levels, implied mid-price, spread in basis points, and binary vig percentage"
+      ]
+    }
+  }
+}
