@@ -75,6 +75,12 @@ Claude Desktop / Cursor MCP config:
 }
 ```
 
+### Try Online on Glama
+
+View the ARB-Radar MCP server listing on [Glama (`R7lab/arb-radar`)](https://glama.ai/mcp/servers/R7lab/arb-radar) to:
+- Browse all 3 MCP tools, schemas, and the live quality score badge.
+- Test the server online before installing using [Glama MCP Inspector](https://glama.ai/mcp/inspector).
+
 ### MCP Tools
 
 1. **`scan_prediction_markets`** — Query and rank normalized binary prediction markets across `kalshi`, `polymarket`, and `manifold` by `query`, `venues`, `min_volume_usd`, `sort_by` (`volume_desc`, `yes_prob_desc`, `yes_prob_asc`, `spread_asc`), and `max_items` (`1..30`).
