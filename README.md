@@ -13,7 +13,7 @@
 - **Live Arb Terminal**: [https://r7ai.xyz/arb](https://r7ai.xyz/arb) *(real-time 360-market odds monitor & cross-venue YES probability divergence radar)*
 - **Remote Streamable-HTTP MCP**: `https://r7ai.xyz/arb/api/mcp` *(Official MCP Registry: `io.github.R7lab/arb-radar`)*
 - **Docker Stdio MCP**: `docker run -i --rm ghcr.io/r7lab/arb-radar:latest`
-- **Pay-Per-Call x402 REST (`$0.01` Base/Polygon USDC)**: `https://r7ai.xyz/mcp/v1/prediction-markets`
+- **Pay-Per-Call x402 v2 REST (`$0.01` Base/Polygon USDC)**: `POST https://r7ai.xyz/mcp/v1/prediction-markets` ([x402scan listing](https://www.x402scan.com/server/b9a9f5ab-7e7d-495c-84e3-fb55700a2902))
 - **LIVE Apify Store Actor (PPE, `$0.75/1K` records)**: [apify.com/r7lab/prediction-markets-arb-api](https://apify.com/r7lab/prediction-markets-arb-api)
 
 ---
@@ -117,7 +117,7 @@ python3 arb_radar.py --stdio
 ## Bulk & Pay-Per-Call APIs
 
 - **LIVE Apify Store Actor (Pay-Per-Event, `$0.75/1K` records)**: [https://apify.com/r7lab/prediction-markets-arb-api](https://apify.com/r7lab/prediction-markets-arb-api)
-- **x402 Micropayment REST (`$0.01` Base/Polygon USDC, zero signup)**: `POST https://r7ai.xyz/mcp/v1/prediction-markets`
+- **x402 v2 Micropayment REST (`$0.01` Base/Polygon USDC, zero signup)**: `POST https://r7ai.xyz/mcp/v1/prediction-markets` ([x402scan listing](https://www.x402scan.com/server/b9a9f5ab-7e7d-495c-84e3-fb55700a2902))
 - **Live Web Arbitrage Terminal**: [https://r7ai.xyz/arb](https://r7ai.xyz/arb)
 
 ---
